@@ -108,11 +108,13 @@ $git pull
 $git rebase
 ```
 ### Fix secret (.env) when commit to git
+- Edit the commit using $git rebase -i <Commit-Id>~1. 
+- Then update the pick to edit on which commit we will edit.
 ```vim
 $git log
 $git rebase -i <COMMIT-ID>~1
 
-edit 8728dbe67 my second commit message 
+edit 8728dbe67 my second commit message  #Change pick to edit so we can edit the Commit in local git repository.
 pick 03d69e5d3 my third commit message
 pick 8053f7b27 my fourth commit message
 
