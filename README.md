@@ -75,8 +75,52 @@ $git checkout branch_name
 $git branch branch_name
 ```
 ### Git Merge
+
+[git-undo-merge-how-to-revert-the-last-merge-commit-in-git](https://www.freecodecamp.org/news/git-undo-merge-how-to-revert-the-last-merge-commit-in-git/)
+
+### Git Log
+Check commit history
 ```vim
-https://www.freecodecamp.org/news/git-undo-merge-how-to-revert-the-last-merge-commit-in-git/
+$git log
+```
+### Git Revert
+- Create new commit and undo the changes preserving history.
+- In case the commit deletes the files you can re-run the $git revert <commit_hash> of the commit.
+```vim
+$git revert <commit_hash>
+```
+### Git fetch
+Bring changes from remote to local repository for review.
+```vim
+$git tfetch
+```
+### Git Pull
+- Update the local git copy. 
+- Download Change from remote to local repository. 
+- Combination of git fetch and git merge.
+```vim
+$git pull
+```
+### Git Rebase
+- Fix if there are update in remote repository that are not yet in the local git copy after git pull. 
+- This is better than $git merge.
+```vim
+$git rebase
+```
+### Fix secret (.env) when commit to git
+```vim
+$git log
+$git rebase -i <COMMIT-ID>~1
+
+edit 8728dbe67 my second commit message 
+pick 03d69e5d3 my third commit message
+pick 8053f7b27 my fourth commit message
+
+$git rebase - -continue
+
+$git commit - -amend
+$git rebase - -continue
+$git push
 ```
 ### References
 [GIT CHEAT SHEET](https://www.freecodecamp.org/news/git-cheat-sheet/)
