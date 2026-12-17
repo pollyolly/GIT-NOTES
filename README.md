@@ -96,7 +96,7 @@ $git revert <commit_hash>
 ### Git fetch
 Bring changes from remote to local repository for review.
 ```vim
-$git tfetch
+$git fetch
 ```
 ### Git Pull
 - Update the local git copy. 
