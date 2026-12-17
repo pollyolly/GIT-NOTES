@@ -1,5 +1,5 @@
 ### Check Local Git Configuration
-```
+```vim
 $git config --list
 ```
 ### Git Add Remote
