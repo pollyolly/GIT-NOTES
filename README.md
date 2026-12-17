@@ -1,3 +1,7 @@
+### Check Local Git Configuration
+```
+$git config --list
+```
 ### Git Add Remote
 ```vim
 $git remote add origin git@github.com:User/UserRepo.git
